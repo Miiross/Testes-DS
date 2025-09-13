@@ -1,4 +1,6 @@
-export function Button()
+export function Button({ onClick, children })
 {
-    return <button>Me clique</button>
+    return <button onClick={onClick}> {children} </button>
+
+    
 }
